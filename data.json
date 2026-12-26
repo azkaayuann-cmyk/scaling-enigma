@@ -1,0 +1,210 @@
+{
+  "title": "EBISUE",
+  "map": "sysphus",
+  "start": "18.00",
+  "pointBin": 0,
+  "players": [
+    {
+      "id": 1798307355188.495,
+      "name": "Kazz",
+      "display": "beliung_vanzz",
+      "pay": "BIN",
+      "points": 2,
+      "absent": true,
+      "history": [
+        {
+          "at": "2026-12-26T18:06:01.232Z",
+          "delta": 1,
+          "reason": "Secret +1"
+        },
+        {
+          "at": "2026-12-26T17:51:09.814Z",
+          "delta": 1,
+          "reason": "Secret +1"
+        }
+      ]
+    },
+    {
+      "id": 1798307355188.779,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.4287,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.022,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.428,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.237,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.9941,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.1697,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.7524,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.7964,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.7888,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.6895,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.0894,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.5527,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.9841,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.761,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.939,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.5186,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.1448,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": []
+    },
+    {
+      "id": 1798307355188.363,
+      "name": "",
+      "display": "",
+      "pay": "",
+      "points": 0,
+      "absent": false,
+      "history": [
+        {
+          "at": "2026-12-26T17:52:34.820Z",
+          "delta": -1,
+          "reason": "Koreksi -1"
+        },
+        {
+          "at": "2026-12-26T17:52:31.971Z",
+          "delta": 1,
+          "reason": "Secret +1"
+        }
+      ]
+    }
+  ]
+}

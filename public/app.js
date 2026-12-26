@@ -1,0 +1,13 @@
+const socket=io();let state;const $=id=>document.getElementById(id);
+async function patch(i,data){await fetch('/api/player/'+i,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});}
+function field(i,k,val,placeholder=''){return `<input value="${esc(val??'')}" placeholder="${placeholder}" data-i="${i}" data-k="${k}">`;}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function render(s){state=s;$('title').value=s.title||'';$('map').value=s.map||'';$('start').value=s.start||'';$('bin').value=s.pointBin||0;
+const sorted=s.players.map((p,i)=>({...p,i})).filter(p=>p.name.trim()).sort((a,b)=>b.points-a.points);
+const medals=['🥇','🥈','🥉'],classes=['first','second','third'];$('podium').innerHTML=[1,0,2].map((rank,pos)=>{let p=sorted[rank];return `<div class="pod ${classes[pos]}"><div class="medal">${medals[rank]}</div><strong>${p?esc(p.display||p.name):'—'}</strong><small>${p?esc(p.name):'MENUNGGU PESERTA'}</small><div class="score">${p?p.points:0} PTS</div></div>`}).join('');
+$('rows').innerHTML=s.players.map((p,i)=>`<tr><td class="num">${i+1}</td><td>${field(i,'name',p.name,'Nama / USN')}</td><td>${field(i,'pay',p.pay,'Pay')}</td><td>${field(i,'display',p.display,'Display nama')}</td><td class="points">${p.points}</td><td><input type="checkbox" data-i="${i}" data-k="absent" ${p.absent?'checked':''}></td><td><div class="actions"><button data-add="${i}">+1 SECRET</button><button class="minus" data-sub="${i}">−1</button></div><small>${p.history?.[0]?esc(p.history[0].reason):'—'}</small></td></tr>`).join('');}
+$('rows').addEventListener('change',e=>{let el=e.target;if(el.dataset.i!==undefined){let v=el.dataset.k==='absent'?el.checked:el.value;patch(+el.dataset.i,{[el.dataset.k]:v});}});
+$('rows').addEventListener('click',e=>{if(e.target.dataset.add!==undefined)patch(+e.target.dataset.add,{delta:1,reason:'Secret +1'});if(e.target.dataset.sub!==undefined)patch(+e.target.dataset.sub,{delta:-1,reason:'Koreksi -1'});});
+$('saveMeta').onclick=()=>fetch('/api/meta',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({title:$('title').value,map:$('map').value,start:$('start').value,pointBin:$('bin').value})});
+$('reset').onclick=()=>{if(confirm('Yakin reset semua peserta dan poin?'))fetch('/api/reset',{method:'POST'});};
+socket.on('state',render);fetch('/api/state').then(r=>r.json()).then(render);
